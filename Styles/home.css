@@ -3,7 +3,7 @@
 }
 body {
     margin: 0;
-    background-color: #f5f2e9;
+    background-color: #F7F4EB;
     font-family: "Lato", sans-serif;
     color: #263d32;
 }
@@ -22,15 +22,15 @@ main {
     border-radius: 5px;
 }
 .welcome {
-    background-color: white;
+    background-color: #B8C9AD;
     padding: 30px;
     text-align: center;
     margin-bottom: 20px;
     border: 1px solid #8b2635;
 }
 h2 {
-    font-family: "Cinzel", serif;
-    color: #8b2635;
+    font-family: Georgia, serif;
+    color: #234D36;
 }
 .welcome p {
     line-height: 1.7;
@@ -39,7 +39,7 @@ h2 {
 }
 main a {
     display: inline-block;
-    background-color: #8b2635;
+    background-color: #A84E32;
     color: white;
     padding: 12px 20px;
     border-radius: 20px;
@@ -47,7 +47,7 @@ main a {
     transition: .3s ease;
 }
 main a:hover {
-    background-color: #5e1925;
+    background-color: #234D36;
     transform: scale(1.05);
 }
 .steps {
@@ -61,10 +61,10 @@ main a:hover {
     border-radius: 5px;
 }
 .steps-content {
-    background-color: white;
+    background-color: #B8C9AD;
     padding: 25px;
     flex: 1;
-    border: 1px solid #8b2635;
+    border: 1px solid #234D36;
 }
 .steps-content ol {
     line-height: 1.8;
@@ -74,11 +74,11 @@ main a:hover {
     margin-bottom: 15px;
 }
 .care {
-    background-color: white;
+    background-color: #B8C9AD;
     padding: 30px;
     text-align: center;
     margin-bottom: 25px;
-    border: 1px solid #8b2635;
+    border: 1px solid #234D36;
 }
 .care p {
     line-height: 1.7;
@@ -86,8 +86,8 @@ main a:hover {
     margin: 15px auto;
 }
 footer {
-    background-color: #8b2635;
-    color: white;
+    background-color: #234D36;
+    color: #F7F4EB;
     text-align: center;
     padding: 20px;
     margin-top: 20px;
